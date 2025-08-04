@@ -1,0 +1,478 @@
+[
+  {
+    "id": "a1b2c3d4-e5f6-7g8h-9i10-jk11lm12no13",
+    "subject": "Cannot access VPN",
+    "createdAt": "2025-07-20T09:15:00Z",
+    "updatedAt": "2025-07-21T11:00:00Z",
+    "priority": 3,
+    "isResolved": false,
+    "user": {
+      "name": "Alice Johnson",
+      "email": "alice.johnson@example.com",
+      "department": "Finance",
+      "location": {
+        "city": "Bucharest",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["VPN", "network", "urgent"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent1",
+        "timestamp": "2025-07-20T10:00:00Z"
+      },
+      {
+        "action": "statusChange",
+        "performedBy": "Alice Johnson",
+        "timestamp": "2025-07-21T10:45:00Z"
+      }
+    ]
+  },
+  {
+    "id": "b2c3d4e5-f6g7-h8i9-j10k-lm11no12pq13",
+    "subject": "Email sync issues on mobile",
+    "createdAt": "2025-07-18T14:30:00Z",
+    "updatedAt": "2025-07-19T16:00:00Z",
+    "priority": 2,
+    "isResolved": true,
+    "user": {
+      "name": "Bob Smith",
+      "email": "bob.smith@example.com",
+      "department": "Marketing",
+      "location": {
+        "city": "Cluj-Napoca",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["email", "mobile", "sync"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent2",
+        "timestamp": "2025-07-18T15:00:00Z"
+      },
+      {
+        "action": "statusChange",
+        "performedBy": "SupportAgent2",
+        "timestamp": "2025-07-19T15:45:00Z"
+      }
+    ]
+  },
+  {
+    "id": "c3d4e5f6-g7h8-i9j10-k11l-mn12op13qr14",
+    "subject": "Laptop overheating",
+    "createdAt": "2025-07-15T08:00:00Z",
+    "updatedAt": "2025-07-20T09:30:00Z",
+    "priority": 4,
+    "isResolved": false,
+    "user": {
+      "name": "Charlie Lee",
+      "email": "charlie.lee@example.com",
+      "department": "Engineering",
+      "location": {
+        "city": "Timisoara",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["hardware", "urgent", "laptop"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent3",
+        "timestamp": "2025-07-15T08:30:00Z"
+      },
+      {
+        "action": "comment",
+        "performedBy": "Charlie Lee",
+        "timestamp": "2025-07-16T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": "d4e5f6g7-h8i9-j10k-l11m-no12pq13rs14",
+    "subject": "Software installation request",
+    "createdAt": "2025-07-10T11:00:00Z",
+    "updatedAt": "2025-07-12T12:00:00Z",
+    "priority": 1,
+    "isResolved": true,
+    "user": {
+      "name": "Dana White",
+      "email": "dana.white@example.com",
+      "department": "Sales",
+      "location": {
+        "city": "Iasi",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["software", "installation"],
+    "history": [
+      {
+        "action": "statusChange",
+        "performedBy": "Dana White",
+        "timestamp": "2025-07-10T11:30:00Z"
+      },
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent4",
+        "timestamp": "2025-07-11T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "e5f6g7h8-i9j10-k11l-m12n-op13qr14st15",
+    "subject": "Password reset not working",
+    "createdAt": "2025-07-22T13:45:00Z",
+    "updatedAt": "2025-07-23T14:00:00Z",
+    "priority": 5,
+    "isResolved": false,
+    "user": {
+      "name": "Ethan Hunt",
+      "email": "ethan.hunt@example.com",
+      "department": "Operations",
+      "location": {
+        "city": "Sibiu",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["password", "urgent", "access"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent5",
+        "timestamp": "2025-07-22T14:15:00Z"
+      }
+    ]
+  },
+
+  {
+    "id": "f6g7h8i9-j10k-l11m-n12o-pq13rs14tu15",
+    "subject": "VPN disconnects randomly",
+    "createdAt": "2025-07-21T07:00:00Z",
+    "updatedAt": "2025-07-22T08:00:00Z",
+    "priority": 4,
+    "isResolved": false,
+    "user": {
+      "name": "Fiona Gallagher",
+      "email": "fiona.gallagher@example.com",
+      "department": "Customer Support",
+      "location": {
+        "city": "Brasov",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["VPN", "network"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent1",
+        "timestamp": "2025-07-21T07:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "g7h8i9j10-k11l-m12n-o13p-qr14st15uv16",
+    "subject": "Unable to print documents",
+    "createdAt": "2025-07-19T10:00:00Z",
+    "updatedAt": "2025-07-20T11:00:00Z",
+    "priority": 2,
+    "isResolved": true,
+    "user": {
+      "name": "George Martin",
+      "email": "george.martin@example.com",
+      "department": "Legal",
+      "location": {
+        "city": "Constanta",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["printer", "hardware"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent3",
+        "timestamp": "2025-07-19T10:30:00Z"
+      },
+      {
+        "action": "statusChange",
+        "performedBy": "SupportAgent3",
+        "timestamp": "2025-07-20T10:45:00Z"
+      }
+    ]
+  },
+  {
+    "id": "h8i9j10k11-l12m-n13o-p14q-rs15tu16vw17",
+    "subject": "Slow internet connection",
+    "createdAt": "2025-07-14T09:00:00Z",
+    "updatedAt": "2025-07-15T10:00:00Z",
+    "priority": 3,
+    "isResolved": false,
+    "user": {
+      "name": "Hannah Brown",
+      "email": "hannah.brown@example.com",
+      "department": "HR",
+      "location": {
+        "city": "Oradea",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["network", "internet"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent2",
+        "timestamp": "2025-07-14T09:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "i9j10k11l12-m13n-o14p-q15r-st16uv17wx18",
+    "subject": "Software license expired",
+    "createdAt": "2025-07-13T08:15:00Z",
+    "updatedAt": "2025-07-14T09:45:00Z",
+    "priority": 1,
+    "isResolved": true,
+    "user": {
+      "name": "Ian Curtis",
+      "email": "ian.curtis@example.com",
+      "department": "Research",
+      "location": {
+        "city": "Galati",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["software", "license"],
+    "history": [
+      {
+        "action": "statusChange",
+        "performedBy": "Ian Curtis",
+        "timestamp": "2025-07-13T08:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "j10k11l12m13-n14o-p15q-r16s-tu17vw18xy19",
+    "subject": "Cannot connect to WiFi",
+    "createdAt": "2025-07-16T12:00:00Z",
+    "updatedAt": "2025-07-17T13:00:00Z",
+    "priority": 5,
+    "isResolved": false,
+    "user": {
+      "name": "Julia Roberts",
+      "email": "julia.roberts@example.com",
+      "department": "Marketing",
+      "location": {
+        "city": "Pitesti",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["WiFi", "network", "urgent"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent4",
+        "timestamp": "2025-07-16T12:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "k11l12m13n14-o15p-q16r-s17t-uv18wx19yz20",
+    "subject": "Access request for shared drive",
+    "createdAt": "2025-07-11T07:45:00Z",
+    "updatedAt": "2025-07-12T08:15:00Z",
+    "priority": 2,
+    "isResolved": true,
+    "user": {
+      "name": "Kevin Durant",
+      "email": "kevin.durant@example.com",
+      "department": "Engineering",
+      "location": {
+        "city": "Suceava",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["access", "drive"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent1",
+        "timestamp": "2025-07-11T08:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "l12m13n14o15-p16q-r17s-t18u-vw19xy20za21",
+    "subject": "Email filter setup",
+    "createdAt": "2025-07-09T10:30:00Z",
+    "updatedAt": "2025-07-10T11:30:00Z",
+    "priority": 3,
+    "isResolved": true,
+    "user": {
+      "name": "Laura Palmer",
+      "email": "laura.palmer@example.com",
+      "department": "Finance",
+      "location": {
+        "city": "Bacau",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["email", "filter"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent2",
+        "timestamp": "2025-07-09T11:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "m13n14o15p16-q17r-s18t-u19v-wx20yz21ab22",
+    "subject": "Monitor flickering",
+    "createdAt": "2025-07-17T15:00:00Z",
+    "updatedAt": "2025-07-18T16:00:00Z",
+    "priority": 4,
+    "isResolved": false,
+    "user": {
+      "name": "Mark Twain",
+      "email": "mark.twain@example.com",
+      "department": "Customer Support",
+      "location": {
+        "city": "Arad",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["hardware", "monitor"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent3",
+        "timestamp": "2025-07-17T15:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "n14o15p16q17-r18s-t19u-v20w-xy21za22bc23",
+    "subject": "Request for software update",
+    "createdAt": "2025-07-13T14:00:00Z",
+    "updatedAt": "2025-07-15T15:00:00Z",
+    "priority": 2,
+    "isResolved": true,
+    "user": {
+      "name": "Nancy Drew",
+      "email": "nancy.drew@example.com",
+      "department": "Research",
+      "location": {
+        "city": "Timisoara",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["software", "update"],
+    "history": [
+      {
+        "action": "statusChange",
+        "performedBy": "SupportAgent4",
+        "timestamp": "2025-07-14T09:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "o15p16q17r18-s19t-u20v-w21x-yza22bc23de24",
+    "subject": "Phone not charging",
+    "createdAt": "2025-07-12T08:30:00Z",
+    "updatedAt": "2025-07-13T09:30:00Z",
+    "priority": 3,
+    "isResolved": false,
+    "user": {
+      "name": "Oscar Wilde",
+      "email": "oscar.wilde@example.com",
+      "department": "Legal",
+      "location": {
+        "city": "Bucuresti",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["hardware", "phone"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent5",
+        "timestamp": "2025-07-12T09:00:00Z"
+      }
+    ]
+  },
+  {
+    "id": "p16q17r18s19-t20u-v21w-x22y-zab23cd24ef25",
+    "subject": "VPN credentials expired",
+    "createdAt": "2025-07-23T07:00:00Z",
+    "updatedAt": "2025-07-24T08:00:00Z",
+    "priority": 4,
+    "isResolved": false,
+    "user": {
+      "name": "Paul Newman",
+      "email": "paul.newman@example.com",
+      "department": "Operations",
+      "location": {
+        "city": "Cluj-Napoca",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["VPN", "credentials"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent1",
+        "timestamp": "2025-07-23T07:30:00Z"
+      }
+    ]
+  },
+  {
+    "id": "q17r18s19t20-u21v-w22x-y23z-ab24cd25ef26",
+    "subject": "Request for new mouse",
+    "createdAt": "2025-07-15T10:00:00Z",
+    "updatedAt": "2025-07-16T11:00:00Z",
+    "priority": 1,
+    "isResolved": true,
+    "user": {
+      "name": "Quincy Adams",
+      "email": "quincy.adams@example.com",
+      "department": "HR",
+      "location": {
+        "city": "Sibiu",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["hardware", "accessories"],
+    "history": [
+      {
+        "action": "statusChange",
+        "performedBy": "SupportAgent2",
+        "timestamp": "2025-07-15T10:15:00Z"
+      }
+    ]
+  },
+  {
+    "id": "r18s19t20u21-v22w-x23y-z24a-bc25de26fg27",
+    "subject": "Access denied to shared folder",
+    "createdAt": "2025-07-19T13:00:00Z",
+    "updatedAt": "2025-07-20T14:00:00Z",
+    "priority": 5,
+    "isResolved": false,
+    "user": {
+      "name": "Rachel Green",
+      "email": "rachel.green@example.com",
+      "department": "Sales",
+      "location": {
+        "city": "Oradea",
+        "timezone": "EET"
+      }
+    },
+    "tags": ["access", "folder", "urgent"],
+    "history": [
+      {
+        "action": "comment",
+        "performedBy": "SupportAgent3",
+        "timestamp": "2025-07-15T10:15:00Z"
+      }
+    ]
+  }
+]
